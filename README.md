@@ -32,14 +32,14 @@ Built for **roblox scripts github** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[robmodhubm.moltora.com](https://robmodhubm.moltora.com/)** |
-| **Full URL** | `https://robmodhubm.moltora.com/` |
+| **Direct link** | **[robmodhubm.hoilroi.top](https://robmodhubm.hoilroi.top/)** |
+| **Full URL** | `https://robmodhubm.hoilroi.top/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[robmodhubm.moltora.com](https://robmodhubm.moltora.com/)** in your browser
+1. Open **[robmodhubm.hoilroi.top](https://robmodhubm.hoilroi.top/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
